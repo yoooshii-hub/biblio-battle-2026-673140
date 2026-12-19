@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+originals/
+unused/
+元の写真/
+使わなかった写真/
+selection.json
+*.heic
+*.HEIC
+.env*

@@ -1,0 +1,19 @@
+{
+  "name": "biblio-battle-2026-673140",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "sass": "^1.109.0",
+    "typescript": "^7.1.2"
+  }
+}
