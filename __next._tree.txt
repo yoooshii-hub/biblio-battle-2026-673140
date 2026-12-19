@@ -124,4 +124,4 @@
 :HL["/biblio-battle-2026-673140/_next/static/media/ffca79f12fdcb70c-s.p.3m81nk3sxh-3a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/biblio-battle-2026-673140/1f47f31db73478d8a1aa01d1bd89df09.jpeg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"p9x65pzSP0BvkOPOiGhU9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"J4cP_LTt1YFltWmZuTilA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

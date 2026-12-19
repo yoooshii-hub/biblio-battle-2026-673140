@@ -3,4 +3,4 @@
 :HL["/biblio-battle-2026-673140/_next/static/chunks/23hwakfzllpio.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"p9x65pzSP0BvkOPOiGhU9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"J4cP_LTt1YFltWmZuTilA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
